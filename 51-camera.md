@@ -1,5 +1,3 @@
-# [Vision](https://github.com/liuwake/Vision) [Home](Home)
-
 # [51camera北京志强科技](http://51camera.com.cn/)
 
 # Supplier
