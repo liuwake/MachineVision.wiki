@@ -3,7 +3,8 @@
 # [Dahua](https://www.dahuatech.com/)
 
 ## [设备网络SDK](https://www.dahuatech.com/service/downloadlists/836.html)
-- Download
+- [设备网络SDK_Win32_V3.050.0000005.3](http://7viih2.com1.z0.glb.clouddn.com/2.8.01.01.00617/20190305/803525_General_NetSDK_Chn_Win32_IS_V3.050.0000005.3.R.190225.7z)
+- [设备网络SDK_Win64_V3.050.0000005.3](http://7viih2.com1.z0.glb.clouddn.com/2.8.01.01.00618/20190305/803527_General_NetSDK_Chn_Win64_IS_V3.050.0000005.3.R.190225.7z)
 
 
 # [Product Center](https://www.dahuatech.com/product/lists/13.html?area=18)
